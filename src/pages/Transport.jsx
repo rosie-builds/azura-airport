@@ -32,7 +32,7 @@ export default function Transport() {
       <Section>
         <div className="grid-2" style={{ gridTemplateColumns: 'minmax(0, 1.2fr) minmax(0, 0.8fr)', alignItems: 'start' }}>
           <div>
-            <SectionHead eyebrow={t('transport.rail')} title={tx({ en: 'Trains below Terminal 3', ar: 'قطارات أسفل الصالة ٣' })} />
+            <SectionHead eyebrow={t('transport.rail')} title={tx({ en: 'Trains below Terminal 3', ar: 'قطارات أسفل الصالة 3' })} />
             <div className="board-shell">
               <div className="board-head" style={{ gridTemplateColumns: '90px 1.4fr 1fr 90px' }}>
                 <span>{t('common.time')}</span>

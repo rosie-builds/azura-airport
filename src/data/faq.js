@@ -3,7 +3,7 @@ export const faqs = [
     q: { en: 'How early should I arrive before my flight?', ar: 'كم من الوقت قبل الرحلة يجب أن أصل؟' },
     a: {
       en: 'Three hours before a long-haul departure and two hours before a short-haul one. Security queues are longest between 06:00 and 09:00 and again from 17:00 to 20:00. If you are checking a bag, add twenty minutes.',
-      ar: 'ثلاث ساعات قبل الرحلات الطويلة وساعتان قبل القصيرة. أطول طوابير الأمن بين ٠٦:٠٠ و٠٩:٠٠ ثم بين ١٧:٠٠ و٢٠:٠٠. وإذا كنت تسلّم حقيبة، أضف عشرين دقيقة.',
+      ar: 'ثلاث ساعات قبل الرحلات الطويلة وساعتان قبل القصيرة. أطول طوابير الأمن بين 06:00 و09:00 ثم بين 17:00 و20:00. وإذا كنت تسلّم حقيبة، أضف عشرين دقيقة.',
     },
   },
   {
@@ -17,49 +17,49 @@ export const faqs = [
     q: { en: 'Can I walk between terminals?', ar: 'هل يمكنني المشي بين الصالات؟' },
     a: {
       en: 'Terminals 1, 2 and 3 are connected airside by walkways. Terminal 4 is reached by the automated people mover, and Terminal 5 by shuttle bus or the landside walkway from P5. Allow fifteen minutes between the furthest pair.',
-      ar: 'الصالات ١ و٢ و٣ متصلة بعد الأمن بممرات مشي. ويُوصل إلى الصالة ٤ بالقطار الآلي، وإلى الصالة ٥ بحافلة مكوكية أو ممر المشي قبل الأمن من P5. احسب خمس عشرة دقيقة بين أبعد صالتين.',
+      ar: 'الصالات 1 و2 و3 متصلة بعد الأمن بممرات مشي. ويُوصل إلى الصالة 4 بالقطار الآلي، وإلى الصالة 5 بحافلة مكوكية أو ممر المشي قبل الأمن من P5. احسب خمس عشرة دقيقة بين أبعد صالتين.',
     },
   },
   {
     q: { en: 'Is there a left-luggage service?', ar: 'هل توجد خدمة حفظ أمتعة؟' },
     a: {
       en: 'Yes, on the arrivals level of Terminal 3 and in Terminal 1 near door 4. Items are held for up to 30 days. Oversized items such as bicycles and surfboards are accepted at Terminal 3 only.',
-      ar: 'نعم، في طابق الوصول بالصالة ٣ وفي الصالة ١ قرب الباب ٤. تُحفظ الأمتعة حتى ٣٠ يومًا. وتُقبل القطع كبيرة الحجم كالدراجات وألواح الركمجة في الصالة ٣ فقط.',
+      ar: 'نعم، في طابق الوصول بالصالة 3 وفي الصالة 1 قرب الباب 4. تُحفظ الأمتعة حتى 30 يومًا. وتُقبل القطع كبيرة الحجم كالدراجات وألواح الركمجة في الصالة 3 فقط.',
     },
   },
   {
     q: { en: 'What happens if my flight is delayed overnight?', ar: 'ماذا يحدث إذا تأخرت رحلتي حتى الصباح؟' },
     a: {
       en: 'Your airline decides on hotels and meals. The airport keeps the Terminal 3 food hall and the arrivals cafés open, and guest services can help with rebooking desks and quiet seating. Sleep pods at Terminal 4 can be booked by the hour.',
-      ar: 'شركة الطيران تقرر الفنادق والوجبات. ويُبقي المطار صالة الطعام في الصالة ٣ ومقاهي الوصول مفتوحة، ويمكن لخدمات الضيوف المساعدة في مكاتب إعادة الحجز والمقاعد الهادئة. وكبسولات النوم في الصالة ٤ تُحجز بالساعة.',
+      ar: 'شركة الطيران تقرر الفنادق والوجبات. ويُبقي المطار صالة الطعام في الصالة 3 ومقاهي الوصول مفتوحة، ويمكن لخدمات الضيوف المساعدة في مكاتب إعادة الحجز والمقاعد الهادئة. وكبسولات النوم في الصالة 4 تُحجز بالساعة.',
     },
   },
   {
     q: { en: 'Can I book parking on the day?', ar: 'هل يمكنني حجز موقف في اليوم نفسه؟' },
     a: {
       en: 'Yes, subject to space. Booking ahead is usually cheaper and guarantees a bay. Cancellations are free up to 24 hours before your arrival time, and the barrier reads your booking reference.',
-      ar: 'نعم، حسب السعة. الحجز المسبق عادة أرخص ويضمن موقفًا. والإلغاء مجاني حتى ٢٤ ساعة قبل وقت الوصول، وتقرأ البوابة رقم حجزك.',
+      ar: 'نعم، حسب السعة. الحجز المسبق عادة أرخص ويضمن موقفًا. والإلغاء مجاني حتى 24 ساعة قبل وقت الوصول، وتقرأ البوابة رقم حجزك.',
     },
   },
   {
     q: { en: 'Do you offer assistance for reduced mobility?', ar: 'هل تقدمون مساعدة لمن لديهم محدودية حركة؟' },
     a: {
       en: 'Free assistance is available from the kerb to your seat. Book it through your airline at least 48 hours ahead where possible, or ask at any assistance desk on the day. You do not need to explain your condition to anyone.',
-      ar: 'المساعدة مجانية من الرصيف إلى مقعدك. احجزها عبر شركة الطيران قبل ٤٨ ساعة إن أمكن، أو اطلبها في أي مكتب مساعدة في اليوم نفسه. ولست مضطرًا لشرح حالتك لأي شخص.',
+      ar: 'المساعدة مجانية من الرصيف إلى مقعدك. احجزها عبر شركة الطيران قبل 48 ساعة إن أمكن، أو اطلبها في أي مكتب مساعدة في اليوم نفسه. ولست مضطرًا لشرح حالتك لأي شخص.',
     },
   },
   {
     q: { en: 'Where can I smoke?', ar: 'أين يمكنني التدخين؟' },
     a: {
       en: 'There is no smoking indoors, including in the lounges. Designated outdoor areas are outside doors 2 and 5 of Terminal 1, and on the terrace at Terminal 2 for lounge guests.',
-      ar: 'لا تدخين داخل المباني، بما في ذلك الصالات. والمناطق الخارجية المخصصة خارج البابين ٢ و٥ في الصالة ١، وعلى تراس الصالة ٢ لضيوف الصالة.',
+      ar: 'لا تدخين داخل المباني، بما في ذلك الصالات. والمناطق الخارجية المخصصة خارج البابين 2 و5 في الصالة 1، وعلى تراس الصالة 2 لضيوف الصالة.',
     },
   },
   {
     q: { en: 'Can I bring my medication through security?', ar: 'هل يمكنني إحضار دوائي عبر الأمن؟' },
     a: {
       en: 'Yes. Keep medication in its original packaging and tell the officer before screening. Liquids needed for medical reasons, including insulin and baby formula, are exempt from the 100 ml limit but are screened separately.',
-      ar: 'نعم. احفظ الدواء في عبوته الأصلية وأخبر الضابط قبل التفتيش. السوائل اللازمة لأسباب طبية، بما فيها الإنسولين وحليب الأطفال، مستثناة من حد ١٠٠ مل لكنها تُفتش بشكل منفصل.',
+      ar: 'نعم. احفظ الدواء في عبوته الأصلية وأخبر الضابط قبل التفتيش. السوائل اللازمة لأسباب طبية، بما فيها الإنسولين وحليب الأطفال، مستثناة من حد 100 مل لكنها تُفتش بشكل منفصل.',
     },
   },
   {
@@ -75,7 +75,7 @@ export const parkingProducts = [
   {
     id: 'short',
     name: { en: 'Short stay', ar: 'قصير الأمد' },
-    desc: { en: 'Covered multi-storey next to the terminal. Best for trips under 24 hours.', ar: 'مبنى مغطى بجوار الصالة. الأفضل للرحلات أقل من ٢٤ ساعة.' },
+    desc: { en: 'Covered multi-storey next to the terminal. Best for trips under 24 hours.', ar: 'مبنى مغطى بجوار الصالة. الأفضل للرحلات أقل من 24 ساعة.' },
     price: 3,
     unit: 'hour',
     dayCap: 18,
@@ -85,7 +85,7 @@ export const parkingProducts = [
   {
     id: 'long',
     name: { en: 'Long stay', ar: 'طويل الأمد' },
-    desc: { en: 'Open-air car park with a shuttle every 8 minutes, 24 hours a day.', ar: 'موقف مفتوح بحافلة كل ٨ دقائق، على مدار الساعة.' },
+    desc: { en: 'Open-air car park with a shuttle every 8 minutes, 24 hours a day.', ar: 'موقف مفتوح بحافلة كل 8 دقائق، على مدار الساعة.' },
     price: 8,
     unit: 'day',
     dayCap: 8,

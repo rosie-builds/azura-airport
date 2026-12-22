@@ -825,8 +825,13 @@ html.ar .hero-meta span {
 }
 
 .hero-board-head h3 {
-  font-size: 1.05rem;
+  font-size: 1.08rem;
   font-weight: 600;
+}
+
+html.ar .hero-board-head h3 {
+  font-size: 1.2rem;
+  letter-spacing: 0;
 }
 
 .hero-board-head .live {
@@ -1386,6 +1391,14 @@ html[dir='rtl'] .select-field {
 
 html.ar .board-head {
   letter-spacing: 0;
+  font-size: 0.78rem;
+}
+
+html.ar .hb-sub,
+html.ar .board-flight,
+html.ar .card-meta,
+html.ar .news-date {
+  font-size: 0.82rem;
 }
 
 .board-list {

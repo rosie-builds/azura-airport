@@ -1,7 +1,7 @@
 export const news = [
   {
     slug: 'terminal-3-east-concourse',
-    title: { en: 'Terminal 3 opens its east concourse', ar: 'الصالة ٣ تفتح ممرها الشرقي' },
+    title: { en: 'Terminal 3 opens its east concourse', ar: 'الصالة 3 تفتح ممرها الشرقي' },
     dek: {
       en: 'Six new gates, a second security lane and a quieter walk to the C gates are now open to passengers.',
       ar: 'ست بوابات جديدة، وممر تفتيش ثانٍ، ومسافة مشي أهدأ إلى بوابات C، كلها مفتوحة الآن للمسافرين.',
@@ -15,7 +15,7 @@ export const news = [
         type: 'p',
         text: {
           en: 'The east concourse at Terminal 3 opened this week after two years of construction, adding six gates and a second security lane at the C crossing. The new wing is connected to the main hall by a 90-metre walkway with windows on both sides.',
-          ar: 'افتُتح الممر الشرقي في الصالة ٣ هذا الأسبوع بعد عامين من البناء، مضيفًا ست بوابات وممر تفتيش ثانيًا عند ملتقى C. ويرتبط الجناح الجديد بالقاعة الرئيسية عبر ممر بطول ٩٠ مترًا بنوافذ على الجانبين.',
+          ar: 'افتُتح الممر الشرقي في الصالة 3 هذا الأسبوع بعد عامين من البناء، مضيفًا ست بوابات وممر تفتيش ثانيًا عند ملتقى C. ويرتبط الجناح الجديد بالقاعة الرئيسية عبر ممر بطول 90 مترًا بنوافذ على الجانبين.',
         },
       },
       {
@@ -57,7 +57,7 @@ export const news = [
         type: 'p',
         text: {
           en: 'Three carriers will add winter services from AZURA in January: four weekly flights to Nairobi from Terminal 4, twice weekly to Tbilisi from Terminal 5, and a daily Malaga service from Terminal 2.',
-          ar: 'ستضيف ثلاث شركات خدمات شتوية من أزورا في يناير: أربع رحلات أسبوعيًا إلى نيروبي من الصالة ٤، ورحلتان أسبوعيًا إلى تبليسي من الصالة ٥، ورحلة يومية إلى مالقة من الصالة ٢.',
+          ar: 'ستضيف ثلاث شركات خدمات شتوية من أزورا في يناير: أربع رحلات أسبوعيًا إلى نيروبي من الصالة 4، ورحلتان أسبوعيًا إلى تبليسي من الصالة 5، ورحلة يومية إلى مالقة من الصالة 2.',
         },
       },
       {
@@ -81,7 +81,7 @@ export const news = [
     title: { en: 'A solar canopy now covers short-stay parking', ar: 'مظلة شمسية تغطي المواقف قصيرة الأمد' },
     dek: {
       en: 'The canopy over car park P5 shades 420 spaces and feeds the terminal’s lighting circuits.',
-      ar: 'المظلة فوق الموقف P5 تظلل ٤٢٠ موقفًا وتغذي دوائر إنارة الصالة.',
+      ar: 'المظلة فوق الموقف P5 تظلل 420 موقفًا وتغذي دوائر إنارة الصالة.',
     },
     category: { en: 'Sustainability', ar: 'الاستدامة' },
     date: '2026-11-27',
@@ -92,7 +92,7 @@ export const news = [
         type: 'p',
         text: {
           en: 'A canopy of solar panels over the short-stay car park at Terminal 5 is now producing power, shading 420 spaces and feeding the terminal’s lighting circuits during daylight hours.',
-          ar: 'مظلة من الألواح الشمسية فوق موقف السيارات قصير الأمد عند الصالة ٥ تنتج الكهرباء الآن، وتظلل ٤٢٠ موقفًا، وتغذي دوائر إنارة الصالة في ساعات النهار.',
+          ar: 'مظلة من الألواح الشمسية فوق موقف السيارات قصير الأمد عند الصالة 5 تنتج الكهرباء الآن، وتظلل 420 موقفًا، وتغذي دوائر إنارة الصالة في ساعات النهار.',
         },
       },
       {
@@ -113,10 +113,10 @@ export const news = [
   },
   {
     slug: 'sensory-room-terminal-2',
-    title: { en: 'A sensory room opens in Terminal 2', ar: 'غرفة حسية تفتح في الصالة ٢' },
+    title: { en: 'A sensory room opens in Terminal 2', ar: 'غرفة حسية تفتح في الصالة 2' },
     dek: {
       en: 'A quiet, dimly lit space next to gate B7 is bookable in 30-minute slots for passengers who need a calmer wait.',
-      ar: 'مساحة هادئة خفيفة الإضاءة بجوار البوابة B7 يمكن حجزها في فترات ٣٠ دقيقة لمن يحتاج انتظارًا أهدأ.',
+      ar: 'مساحة هادئة خفيفة الإضاءة بجوار البوابة B7 يمكن حجزها في فترات 30 دقيقة لمن يحتاج انتظارًا أهدأ.',
     },
     category: { en: 'Accessibility', ar: 'إمكانية الوصول' },
     date: '2026-11-18',
@@ -127,28 +127,28 @@ export const news = [
         type: 'p',
         text: {
           en: 'The new sensory room at Terminal 2 sits beside gate B7, away from the main walkway. It has adjustable lighting, soft seating, a weighted blanket and a small selection of quiet objects.',
-          ar: 'تقع الغرفة الحسية الجديدة في الصالة ٢ بجوار البوابة B7 بعيدًا عن الممر الرئيسي. وفيها إضاءة قابلة للتعديل ومقاعد ناعمة وبطانية ثقيلة ومجموعة صغيرة من الأدوات الهادئة.',
+          ar: 'تقع الغرفة الحسية الجديدة في الصالة 2 بجوار البوابة B7 بعيدًا عن الممر الرئيسي. وفيها إضاءة قابلة للتعديل ومقاعد ناعمة وبطانية ثقيلة ومجموعة صغيرة من الأدوات الهادئة.',
         },
       },
       {
         type: 'p',
         text: {
           en: 'Access is free and booked at the guest services desk or through the assistance team. Slots last 30 minutes, with a fifteen-minute gap between bookings so the room can be reset.',
-          ar: 'الدخول مجاني ويُحجز في مكتب خدمات الضيوف أو عبر فريق المساعدة. مدة الفترة ٣٠ دقيقة، مع فاصل خمس عشرة دقيقة بين الحجوزات لإعادة تهيئة الغرفة.',
+          ar: 'الدخول مجاني ويُحجز في مكتب خدمات الضيوف أو عبر فريق المساعدة. مدة الفترة 30 دقيقة، مع فاصل خمس عشرة دقيقة بين الحجوزات لإعادة تهيئة الغرفة.',
         },
       },
       {
         type: 'p',
         text: {
           en: 'A second room is planned for Terminal 3 next year, modelled on the same design but with a larger waiting area outside.',
-          ar: 'من المقرر إنشاء غرفة ثانية في الصالة ٣ العام المقبل، على التصميم نفسه لكن بمنطقة انتظار أكبر بالخارج.',
+          ar: 'من المقرر إنشاء غرفة ثانية في الصالة 3 العام المقبل، على التصميم نفسه لكن بمنطقة انتظار أكبر بالخارج.',
         },
       },
     ],
   },
   {
     slug: 'terminal-5-food-hall',
-    title: { en: 'Five kitchens open in the Terminal 5 food hall', ar: 'خمسة مطابخ تفتح في صالة طعام الصالة ٥' },
+    title: { en: 'Five kitchens open in the Terminal 5 food hall', ar: 'خمسة مطابخ تفتح في صالة طعام الصالة 5' },
     dek: {
       en: 'The late-night food hall is now fully let, with a bakery and a juice bar joining the original counters.',
       ar: 'صالة الطعام الليلية مكتملة الآن، مع مخبز وبار عصير ينضمان إلى الكشكات الأصلية.',
@@ -162,7 +162,7 @@ export const news = [
         type: 'p',
         text: {
           en: 'The food hall at Terminal 5 is now fully occupied, with a bakery and a juice bar opening this month alongside the three original counters. It stays open until 02:00 to serve the last bank of departures.',
-          ar: 'صالة الطعام في الصالة ٥ مكتملة الآن، مع افتتاح مخبز وبار عصير هذا الشهر إلى جانب الكشكات الثلاثة الأصلية. وتبقى مفتوحة حتى الساعة ٢:٠٠ لخدمة آخر مجموعة مغادرات.',
+          ar: 'صالة الطعام في الصالة 5 مكتملة الآن، مع افتتاح مخبز وبار عصير هذا الشهر إلى جانب الكشكات الثلاثة الأصلية. وتبقى مفتوحة حتى الساعة 2:00 لخدمة آخر مجموعة مغادرات.',
         },
       },
       {
@@ -190,7 +190,7 @@ export const news = [
         type: 'p',
         text: {
           en: 'From this week, night departures between 23:00 and 05:00 follow revised corridors that keep aircraft over the industrial belt for longer before turning. The airport expects the change to reduce night noise over the eastern villages.',
-          ar: 'من هذا الأسبوع، تتبع المغادرات الليلية بين ٢٣:٠٠ و٠٥:٠٠ ممرات معدلة تُبقي الطائرات فوق الحزام الصناعي مدة أطول قبل الانعطاف. ويتوقع المطار أن يقلل ذلك الضوضاء الليلية فوق القرى الشرقية.',
+          ar: 'من هذا الأسبوع، تتبع المغادرات الليلية بين 23:00 و05:00 ممرات معدلة تُبقي الطائرات فوق الحزام الصناعي مدة أطول قبل الانعطاف. ويتوقع المطار أن يقلل ذلك الضوضاء الليلية فوق القرى الشرقية.',
         },
       },
       {

@@ -205,7 +205,7 @@ export default function Parking() {
                 <Icon name="arrow" size={16} />
               </button>
               <p className="small muted" style={{ marginTop: 12, textAlign: 'center' }}>
-                {isAr ? 'إلغاء مجاني حتى ٢٤ ساعة قبل الوصول · حجز تجريبي' : 'Free cancellation up to 24 hours before arrival · demo booking'}
+                {isAr ? 'إلغاء مجاني حتى 24 ساعة قبل الوصول · حجز تجريبي' : 'Free cancellation up to 24 hours before arrival · demo booking'}
               </p>
             </div>
 

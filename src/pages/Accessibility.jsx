@@ -15,17 +15,17 @@ const assistanceTypes = [
 
 const facilities = [
   { icon: 'access', title: { en: 'Step-free from kerb to gate', ar: 'مسار بلا درجات من الرصيف إلى البوابة' }, desc: { en: 'Lifts at every level change, and tactile paving along the main routes.', ar: 'مصاعد عند كل تغيير مستوى، وأرضيات لمسية على المسارات الرئيسية.' } },
-  { icon: 'users', title: { en: 'Changing Places toilets', ar: 'دورات Changing Places' }, desc: { en: 'In Terminals 1, 3 and 5, with a hoist and an adult changing bench.', ar: 'في الصالات ١ و٣ و٥، مع رافعة وطاولة تغيير للبالغين.' } },
-  { icon: 'help', title: { en: 'Assistance desks', ar: 'مكاتب المساعدة' }, desc: { en: 'Staffed 24 hours in every arrivals hall and after security in T3.', ar: 'بفريق على مدار الساعة في كل صالة وصول وبعد الأمن في الصالة ٣.' } },
+  { icon: 'users', title: { en: 'Changing Places toilets', ar: 'دورات Changing Places' }, desc: { en: 'In Terminals 1, 3 and 5, with a hoist and an adult changing bench.', ar: 'في الصالات 1 و3 و5، مع رافعة وطاولة تغيير للبالغين.' } },
+  { icon: 'help', title: { en: 'Assistance desks', ar: 'مكاتب المساعدة' }, desc: { en: 'Staffed 24 hours in every arrivals hall and after security in T3.', ar: 'بفريق على مدار الساعة في كل صالة وصول وبعد الأمن في الصالة 3.' } },
   { icon: 'car', title: { en: 'Accessible parking', ar: 'مواقف مهيأة' }, desc: { en: 'Wider bays next to lifts in P1, P3 and P5, free for Blue Badge holders for the first two hours.', ar: 'مواقف أوسع بجوار المصاعد في P1 وP3 وP5، مجانية لحاملي بطاقة ذوي الاحتياجات لأول ساعتين.' } },
   { icon: 'wifi', title: { en: 'Hearing loops and quiet calls', ar: 'حلقات سمعية ومكالمات هادئة' }, desc: { en: 'Induction loops at every information desk and two quiet call booths per terminal.', ar: 'حلقات تحريض مغناطيسي في كل مكتب معلومات وكشكين هادئين للمكالمات بكل صالة.' } },
-  { icon: 'sparkle', title: { en: 'Sensory room', ar: 'غرفة حسية' }, desc: { en: 'Terminal 2, beside gate B7. Free, 30-minute slots, bookable at guest services.', ar: 'الصالة ٢، بجوار البوابة B7. مجانية، فترات ٣٠ دقيقة، تُحجز في خدمات الضيوف.' } },
+  { icon: 'sparkle', title: { en: 'Sensory room', ar: 'غرفة حسية' }, desc: { en: 'Terminal 2, beside gate B7. Free, 30-minute slots, bookable at guest services.', ar: 'الصالة 2، بجوار البوابة B7. مجانية، فترات 30 دقيقة، تُحجز في خدمات الضيوف.' } },
   { icon: 'train', title: { en: 'Accessible rail and taxi', ar: 'قطار وتاكسي مهيأان' }, desc: { en: 'Level boarding on the AZURA Express, and accessible taxis on request at every rank.', ar: 'صعود مستوٍ في أزورا إكسبريس، وسيارات تاكسي مهيأة عند الطلب في كل موقف.' } },
-  { icon: 'bag', title: { en: 'Service animal relief areas', ar: 'مناطق راحة حيوانات الخدمة' }, desc: { en: 'Two airside relief areas in T3 and one landside beside each arrivals hall.', ar: 'منطقتان بعد الأمن في الصالة ٣ وواحدة قبل الأمن بجوار كل صالة وصول.' } },
+  { icon: 'bag', title: { en: 'Service animal relief areas', ar: 'مناطق راحة حيوانات الخدمة' }, desc: { en: 'Two airside relief areas in T3 and one landside beside each arrivals hall.', ar: 'منطقتان بعد الأمن في الصالة 3 وواحدة قبل الأمن بجوار كل صالة وصول.' } },
 ];
 
 const journey = [
-  { title: { en: 'Before you travel', ar: 'قبل السفر' }, desc: { en: 'Book assistance through your airline at least 48 hours ahead, or turn up and ask. No medical proof is required.', ar: 'احجز المساعدة عبر شركة الطيران قبل ٤٨ ساعة على الأقل، أو اطلبها عند الوصول. لا يُطلب أي إثبات طبي.' } },
+  { title: { en: 'Before you travel', ar: 'قبل السفر' }, desc: { en: 'Book assistance through your airline at least 48 hours ahead, or turn up and ask. No medical proof is required.', ar: 'احجز المساعدة عبر شركة الطيران قبل 48 ساعة على الأقل، أو اطلبها عند الوصول. لا يُطلب أي إثبات طبي.' } },
   { title: { en: 'At the kerb', ar: 'عند الرصيف' }, desc: { en: 'Use the assistance call point at each drop-off bay, or ask any member of staff in a teal lanyard.', ar: 'استخدم نقطة نداء المساعدة في كل منطقة إنزال، أو اسأل أي موظف يرتدي شريطًا فيروزيًا.' } },
   { title: { en: 'Check-in and security', ar: 'تسجيل الوصول والأمن' }, desc: { en: 'A dedicated lane at every terminal. You can ask for a private search, and a companion can stay with you.', ar: 'ممر مخصص في كل صالة. يمكنك طلب تفتيش خاص، ويمكن لمرافقك البقاء معك.' } },
   { title: { en: 'To the gate', ar: 'إلى البوابة' }, desc: { en: 'You will be taken to the gate in time for pre-boarding. Tell the team if you would rather board last.', ar: 'سيتم توصيلك إلى البوابة قبل بدء الصعود. أخبر الفريق إن كنت تفضل الصعود أخيرًا.' } },

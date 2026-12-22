@@ -6,7 +6,7 @@ import { terminals } from '../data/terminals.js';
 
 const before = [
   { en: 'Check your terminal and gate on the flight board the morning you fly', ar: 'تحقق من صالتك وبوابتك على لوحة الرحلات صباح السفر' },
-  { en: 'Pack liquids in one clear bag, 100 ml each', ar: 'احزم السوائل في كيس شفاف واحد، ١٠٠ مل لكل عبوة' },
+  { en: 'Pack liquids in one clear bag, 100 ml each', ar: 'احزم السوائل في كيس شفاف واحد، 100 مل لكل عبوة' },
   { en: 'Download your boarding pass and add it to your wallet', ar: 'حمّل بطاقة الصعود وأضفها إلى محفظتك' },
   { en: 'Book parking, a lounge pass or assistance if you need them', ar: 'احجز الموقف أو تصريح الصالة أو المساعدة إن احتجت' },
   { en: 'Charge your phone and any power bank', ar: 'اشحن هاتفك وأي بطارية متنقلة' },
@@ -17,14 +17,14 @@ const atAirport = [
   { en: 'Drop bags at the check-in island for your airline', ar: 'سلّم الأمتعة في جزيرة تسجيل الوصول الخاصة بشركتك' },
   { en: 'Clear security, then follow the gate letter', ar: 'اجتز الأمن ثم اتبع حرف البوابة' },
   { en: 'Fill water bottles after security, at the refill stations', ar: 'املأ قوارير الماء بعد الأمن في محطات التعبئة' },
-  { en: 'Be at the gate 40 minutes before departure', ar: 'كن عند البوابة قبل ٤٠ دقيقة من المغادرة' },
+  { en: 'Be at the gate 40 minutes before departure', ar: 'كن عند البوابة قبل 40 دقيقة من المغادرة' },
 ];
 
 const afterLanding = [
   { en: 'Follow the arrivals signs to immigration or the transfer desk', ar: 'اتبع لوحات الوصول إلى الجوازات أو مكتب الترانزيت' },
   { en: 'Collect bags from the belt shown on the arrivals board', ar: 'استلم الأمتعة من الحزام الظاهر على لوحة الوصول' },
   { en: 'Choose the green or red customs channel', ar: 'اختر الممر الأخضر أو الأحمر في الجمارك' },
-  { en: 'Rail, taxi and ride-hail are all on level 0', ar: 'القطار والتاكسي وتطبيقات النقل كلها في الطابق ٠' },
+  { en: 'Rail, taxi and ride-hail are all on level 0', ar: 'القطار والتاكسي وتطبيقات النقل كلها في الطابق 0' },
   { en: 'Guest services can help with lost bags and onward travel', ar: 'خدمات الضيوف تساعد في الأمتعة المفقودة والسفر التالي' },
 ];
 
@@ -130,7 +130,7 @@ export default function Plan() {
           {[
             { to: '/flights', icon: 'plane', title: t('nav.flights'), sub: t('home.quick.flightsSub') },
             { to: '/parking', icon: 'car', title: t('nav.parking'), sub: t('home.quick.parkingSub') },
-            { to: '/lounges', icon: 'ticket', title: t('nav.lounges'), sub: tx({ en: 'Day passes from $32', ar: 'تصاريح من ٣٢ دولارًا' }) },
+            { to: '/lounges', icon: 'ticket', title: t('nav.lounges'), sub: tx({ en: 'Day passes from $32', ar: 'تصاريح من 32 دولارًا' }) },
             { to: '/accessibility', icon: 'access', title: t('nav.accessibility'), sub: t('home.access.lead') },
           ].map((c) => (
             <Link to={c.to} className="panel-soft" key={c.to} style={{ display: 'block' }}>

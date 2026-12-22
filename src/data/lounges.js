@@ -5,19 +5,19 @@ export const lounges = [
     terminal: 't3',
     image: '/img/lounge-premium.webp',
     hours: '24 hours',
-    maxStay: { en: '4 hours per visit', ar: '٤ ساعات لكل زيارة' },
+    maxStay: { en: '4 hours per visit', ar: '4 ساعات لكل زيارة' },
     price: 65,
     featured: true,
     desc: {
       en: 'The flagship lounge above the C concourse: a marble bar, a quiet work floor with 24 desks, showers and a dining room that changes menu four times a day.',
-      ar: 'الصالة الرئيسية فوق ممر C: بار من الرخام، وطابق عمل هادئ بـ٢٤ مكتبًا، ودشات، وقاعة طعام تتغير قائمتها أربع مرات يوميًا.',
+      ar: 'الصالة الرئيسية فوق ممر C: بار من الرخام، وطابق عمل هادئ بـ24 مكتبًا، ودشات، وقاعة طعام تتغير قائمتها أربع مرات يوميًا.',
     },
     access: [
       { en: 'Business and first class on partner airlines', ar: 'درجة الأعمال والأولى على الشركات الشريكة' },
       { en: 'Day pass, subject to capacity', ar: 'تصريح يومي حسب السعة' },
       { en: 'Lounge membership cardholders', ar: 'حاملو بطاقات عضوية الصالات' },
     ],
-    children: { en: 'All ages; under-12s in the family room', ar: 'كل الأعمار؛ من هم دون ١٢ في الغرفة العائلية' },
+    children: { en: 'All ages; under-12s in the family room', ar: 'كل الأعمار؛ من هم دون 12 في الغرفة العائلية' },
     dress: { en: 'Smart casual', ar: 'أنيق غير رسمي' },
     amenities: [
       { en: 'Buffet and à la carte dining', ar: 'بوفيه وطعام حسب الطلب' },
@@ -34,7 +34,7 @@ export const lounges = [
     terminal: 't1',
     image: '/img/lounge-family.webp',
     hours: '05:00 – 01:00',
-    maxStay: { en: '3 hours per visit', ar: '٣ ساعات لكل زيارة' },
+    maxStay: { en: '3 hours per visit', ar: '3 ساعات لكل زيارة' },
     price: 48,
     featured: false,
     desc: {
@@ -61,18 +61,18 @@ export const lounges = [
     terminal: 't2',
     image: '/img/lounge-premium.webp',
     hours: '05:30 – 23:30',
-    maxStay: { en: '3 hours per visit', ar: '٣ ساعات لكل زيارة' },
+    maxStay: { en: '3 hours per visit', ar: '3 ساعات لكل زيارة' },
     price: 58,
     featured: false,
     desc: {
       en: 'An outdoor terrace with heaters in winter and a bar that opens at 11:00. The only place airside where you can stand outside before you fly.',
-      ar: 'تراس خارجي بسخانات في الشتاء وبار يفتح الساعة ١١:٠٠. المكان الوحيد بعد الأمن حيث يمكنك الوقوف في الهواء الطلق قبل السفر.',
+      ar: 'تراس خارجي بسخانات في الشتاء وبار يفتح الساعة 11:00. المكان الوحيد بعد الأمن حيث يمكنك الوقوف في الهواء الطلق قبل السفر.',
     },
     access: [
       { en: 'Business class on European carriers', ar: 'درجة الأعمال على الشركات الأوروبية' },
-      { en: 'Day pass, 21+ after 18:00', ar: 'تصريح يومي، ٢١+ بعد الساعة ١٨:٠٠' },
+      { en: 'Day pass, 21+ after 18:00', ar: 'تصريح يومي، 21+ بعد الساعة 18:00' },
     ],
-    children: { en: 'Under-12s until 18:00', ar: 'من دون ١٢ حتى الساعة ١٨:٠٠' },
+    children: { en: 'Under-12s until 18:00', ar: 'من دون 12 حتى الساعة 18:00' },
     dress: { en: 'Smart casual', ar: 'أنيق غير رسمي' },
     amenities: [
       { en: 'Outdoor terrace', ar: 'تراس خارجي' },
@@ -98,7 +98,7 @@ export const lounges = [
       { en: 'Day pass, any passenger', ar: 'تصريح يومي لأي مسافر' },
       { en: 'Sleep pods booked by the hour', ar: 'كبسولات نوم تُحجز بالساعة' },
     ],
-    children: { en: '16 and over only', ar: '١٦ سنة وأكثر فقط' },
+    children: { en: '16 and over only', ar: '16 سنة وأكثر فقط' },
     dress: { en: 'Robes provided', ar: 'أرواب متوفرة' },
     amenities: [
       { en: 'Plunge pool', ar: 'حوض ماء بارد' },
@@ -114,7 +114,7 @@ export const lounges = [
     terminal: 't5',
     image: '/img/lounge-family.webp',
     hours: '05:00 – 23:00',
-    maxStay: { en: '3 hours per visit', ar: '٣ ساعات لكل زيارة' },
+    maxStay: { en: '3 hours per visit', ar: '3 ساعات لكل زيارة' },
     price: 32,
     featured: false,
     desc: {
@@ -122,7 +122,7 @@ export const lounges = [
       ar: 'مصممة للعائلات على الرحلات الاقتصادية: منطقة لعب آمنة، وميكروويف، وغرفة تغيير، وطاولات تكفي ستة.',
     },
     access: [
-      { en: 'Day pass per adult, children under 12 free', ar: 'تصريح يومي للبالغ، والأطفال دون ١٢ مجانًا' },
+      { en: 'Day pass per adult, children under 12 free', ar: 'تصريح يومي للبالغ، والأطفال دون 12 مجانًا' },
       { en: 'Priority for families on delayed flights', ar: 'أولوية للعائلات في الرحلات المتأخرة' },
     ],
     children: { en: 'Designed for children', ar: 'مصممة للأطفال' },

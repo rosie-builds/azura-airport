@@ -12,11 +12,11 @@ export const departments = [
 export const roles = [
   {
     id: 'duty-manager-t3',
-    title: { en: 'Duty Terminal Manager, Terminal 3', ar: 'مدير مناوبة الصالة ٣' },
+    title: { en: 'Duty Terminal Manager, Terminal 3', ar: 'مدير مناوبة الصالة 3' },
     dept: 'operations',
     type: { en: 'Full-time', ar: 'دوام كامل' },
-    location: { en: 'Terminal 3 · shift pattern', ar: 'الصالة ٣ · نظام مناوبات' },
-    experience: { en: '5+ years in airport or airline operations', ar: '٥ سنوات أو أكثر في تشغيل المطارات أو شركات الطيران' },
+    location: { en: 'Terminal 3 · shift pattern', ar: 'الصالة 3 · نظام مناوبات' },
+    experience: { en: '5+ years in airport or airline operations', ar: '5 سنوات أو أكثر في تشغيل المطارات أو شركات الطيران' },
     summary: {
       en: 'Run the terminal floor on a rotating shift: gate allocation, disruption recovery and the daily handover to the next duty team.',
       ar: 'إدارة أرضية الصالة في مناوبات متغيرة: توزيع البوابات، ومعالجة الاضطرابات، وتسليم المناوبة لفريق العمل التالي.',
@@ -24,7 +24,7 @@ export const roles = [
     duties: [
       { en: 'Lead the terminal control room during peak and disruption', ar: 'قيادة غرفة التحكم في الصالة خلال الذروة والاضطرابات' },
       { en: 'Coordinate with airlines, ground handlers and immigration', ar: 'التنسيق مع الشركات ومناولي الأرض والجوازات' },
-      { en: 'Own the daily capacity plan for 34 gates', ar: 'مسؤولية خطة السعة اليومية لـ٣٤ بوابة' },
+      { en: 'Own the daily capacity plan for 34 gates', ar: 'مسؤولية خطة السعة اليومية لـ34 بوابة' },
     ],
     skills: [
       { en: 'Incident command', ar: 'قيادة الحوادث' },
@@ -37,7 +37,7 @@ export const roles = [
     title: { en: 'Guest Services Team Leader', ar: 'قائد فريق خدمات الضيوف' },
     dept: 'guest',
     type: { en: 'Full-time', ar: 'دوام كامل' },
-    location: { en: 'Terminal 1 · arrivals', ar: 'الصالة ١ · الوصول' },
+    location: { en: 'Terminal 1 · arrivals', ar: 'الصالة 1 · الوصول' },
     experience: { en: '2+ years leading a front-of-house team', ar: 'سنتان أو أكثر في قيادة فريق استقبال' },
     summary: {
       en: 'Lead a team of eleven on the arrivals floor, from meeting passengers to solving the problems that do not fit a script.',
@@ -60,7 +60,7 @@ export const roles = [
     dept: 'security',
     type: { en: 'Full-time', ar: 'دوام كامل' },
     location: { en: 'All terminals · shift pattern', ar: 'كل الصالات · نظام مناوبات' },
-    experience: { en: 'Training provided; certification required within 90 days', ar: 'التدريب متوفر؛ الشهادة مطلوبة خلال ٩٠ يومًا' },
+    experience: { en: 'Training provided; certification required within 90 days', ar: 'التدريب متوفر؛ الشهادة مطلوبة خلال 90 يومًا' },
     summary: {
       en: 'Screen passengers and bags at the security lanes, with a focus on consistency and on explaining the process to people who are nervous.',
       ar: 'تفتيش المسافرين والحقائب في ممرات الأمن، مع التركيز على الثبات وشرح الإجراء لمن يشعر بالتوتر.',
@@ -81,11 +81,11 @@ export const roles = [
     title: { en: 'Baggage Systems Engineer', ar: 'مهندس أنظمة الأمتعة' },
     dept: 'engineering',
     type: { en: 'Full-time', ar: 'دوام كامل' },
-    location: { en: 'Terminal 3 · baggage hall', ar: 'الصالة ٣ · صالة الأمتعة' },
-    experience: { en: '3+ years with conveyor or sortation systems', ar: '٣ سنوات أو أكثر مع أنظمة السيور والفرز' },
+    location: { en: 'Terminal 3 · baggage hall', ar: 'الصالة 3 · صالة الأمتعة' },
+    experience: { en: '3+ years with conveyor or sortation systems', ar: '3 سنوات أو أكثر مع أنظمة السيور والفرز' },
     summary: {
       en: 'Keep 32 kilometres of conveyor and two sortation systems running, and find the fault before it becomes a delayed bag.',
-      ar: 'الحفاظ على ٣٢ كيلومترًا من السيور ونظامي فرز، واكتشاف العطل قبل أن يصبح حقيبة متأخرة.',
+      ar: 'الحفاظ على 32 كيلومترًا من السيور ونظامي فرز، واكتشاف العطل قبل أن يصبح حقيبة متأخرة.',
     },
     duties: [
       { en: 'Run preventive maintenance on the sortation line', ar: 'تنفيذ الصيانة الوقائية لخط الفرز' },
@@ -104,10 +104,10 @@ export const roles = [
     dept: 'commercial',
     type: { en: 'Full-time', ar: 'دوام كامل' },
     location: { en: 'Airport offices · hybrid', ar: 'مكاتب المطار · عمل مرن' },
-    experience: { en: '4+ years in retail leasing or brand partnerships', ar: '٤ سنوات أو أكثر في تأجير التجزئة أو شراكات العلامات' },
+    experience: { en: '4+ years in retail leasing or brand partnerships', ar: '4 سنوات أو أكثر في تأجير التجزئة أو شراكات العلامات' },
     summary: {
       en: 'Look after 80+ retail and food tenants, from lease renewals to the performance reviews that decide who stays.',
-      ar: 'رعاية أكثر من ٨٠ مستأجرًا في التجزئة والطعام، من تجديد العقود إلى مراجعات الأداء التي تحدد من يبقى.',
+      ar: 'رعاية أكثر من 80 مستأجرًا في التجزئة والطعام، من تجديد العقود إلى مراجعات الأداء التي تحدد من يبقى.',
     },
     duties: [
       { en: 'Own the tenant performance review cycle', ar: 'مسؤولية دورة مراجعة أداء المستأجرين' },
@@ -126,7 +126,7 @@ export const roles = [
     dept: 'digital',
     type: { en: 'Full-time', ar: 'دوام كامل' },
     location: { en: 'Airport offices · hybrid', ar: 'مكاتب المطار · عمل مرن' },
-    experience: { en: '3+ years designing consumer products', ar: '٣ سنوات أو أكثر في تصميم منتجات للمستهلك' },
+    experience: { en: '3+ years designing consumer products', ar: '3 سنوات أو أكثر في تصميم منتجات للمستهلك' },
     summary: {
       en: 'Design the screens passengers use on the day they travel: flight status, wayfinding, parking and assistance requests.',
       ar: 'تصميم الشاشات التي يستخدمها المسافرون يوم السفر: حالة الرحلات، والإرشاد، والمواقف، وطلبات المساعدة.',
@@ -169,7 +169,7 @@ export const roles = [
     title: { en: 'Special Assistance Coordinator', ar: 'منسق مساعدة خاصة' },
     dept: 'guest',
     type: { en: 'Full-time', ar: 'دوام كامل' },
-    location: { en: 'Terminal 3 · assistance desk', ar: 'الصالة ٣ · مكتب المساعدة' },
+    location: { en: 'Terminal 3 · assistance desk', ar: 'الصالة 3 · مكتب المساعدة' },
     experience: { en: 'Experience in care or accessible travel services', ar: 'خبرة في خدمات الرعاية أو السفر الميسر' },
     summary: {
       en: 'Coordinate assistance requests from booking to seat, and make sure the promised help is actually waiting when the passenger arrives.',
@@ -192,7 +192,7 @@ export const roles = [
     dept: 'engineering',
     type: { en: 'Full-time', ar: 'دوام كامل' },
     location: { en: 'Airport offices · hybrid', ar: 'مكاتب المطار · عمل مرن' },
-    experience: { en: '5+ years in energy or environmental programmes', ar: '٥ سنوات أو أكثر في برامج الطاقة أو البيئة' },
+    experience: { en: '5+ years in energy or environmental programmes', ar: '5 سنوات أو أكثر في برامج الطاقة أو البيئة' },
     summary: {
       en: 'Run the airport’s energy and waste programmes, including the solar canopy rollout and the water recovery plan.',
       ar: 'إدارة برامج الطاقة والنفايات في المطار، بما فيها نشر المظلات الشمسية وخطة استعادة المياه.',
@@ -214,7 +214,7 @@ export const roles = [
     dept: 'people',
     type: { en: 'Full-time', ar: 'دوام كامل' },
     location: { en: 'Airport offices · terminals', ar: 'مكاتب المطار · الصالات' },
-    experience: { en: '3+ years in HR partnering for shift teams', ar: '٣ سنوات أو أكثر كشريك موارد بشرية لفرق مناوبات' },
+    experience: { en: '3+ years in HR partnering for shift teams', ar: '3 سنوات أو أكثر كشريك موارد بشرية لفرق مناوبات' },
     summary: {
       en: 'Support the teams who work nights, weekends and holidays, with rosters, wellbeing and the small fixes that keep people.',
       ar: 'دعم الفرق التي تعمل ليلًا وفي عطلات نهاية الأسبوع والأعياد، بالجداول والرفاهية والإصلاحات الصغيرة التي تُبقي الناس.',

@@ -8,7 +8,7 @@ export default function Security() {
 
   const steps = [
     { title: { en: 'Boarding pass and ID', ar: 'بطاقة الصعود والهوية' }, desc: { en: 'Have your boarding pass ready, on paper or on your phone. Passports are checked at the lane entrance.', ar: 'جهّز بطاقة الصعود، ورقية أو على هاتفك. وتُفحص جوازات السفر عند مدخل الممر.' } },
-    { title: { en: 'Liquids out', ar: 'أخرج السوائل' }, desc: { en: 'Containers of 100 ml or less, in one clear resealable bag of about one litre. Bags are provided free at the lane.', ar: 'عبوات ١٠٠ مل أو أقل، في كيس شفاف واحد قابل للإغلاق بسعة لتر تقريبًا. الأكياس متوفرة مجانًا في الممر.' } },
+    { title: { en: 'Liquids out', ar: 'أخرج السوائل' }, desc: { en: 'Containers of 100 ml or less, in one clear resealable bag of about one litre. Bags are provided free at the lane.', ar: 'عبوات 100 مل أو أقل، في كيس شفاف واحد قابل للإغلاق بسعة لتر تقريبًا. الأكياس متوفرة مجانًا في الممر.' } },
     { title: { en: 'Electronics out', ar: 'أخرج الأجهزة' }, desc: { en: 'Laptops and tablets come out of their bags and go in a separate tray. Phones can stay in your pocket in most lanes.', ar: 'تُخرج الحواسيب والأجهزة اللوحية من حقائبها وتوضع في صينية منفصلة. ويمكن إبقاء الهاتف في الجيب في معظم الممرات.' } },
     { title: { en: 'Walk through', ar: 'المرور' }, desc: { en: 'Body scanners are used at all lanes. If you prefer a pat-down, ask, and it will be done privately by an officer of your gender.', ar: 'تُستخدم ماسحات الجسم في كل الممرات. وإذا فضلت التفتيش اليدوي، اطلبه وسيُجرى بشكل خاص بواسطة ضابط من جنسك.' } },
     { title: { en: 'Collect and repack', ar: 'الاستلام وإعادة التعبئة' }, desc: { en: 'Repack away from the belt, at the benches just past screening, so the queue keeps moving.', ar: 'أعد التعبئة بعيدًا عن الحزام، عند الطاولات بعد التفتيش، حتى يستمر الطابور في الحركة.' } },
@@ -19,7 +19,7 @@ export default function Security() {
       q: { en: 'Weapons and sharp objects', ar: 'الأسلحة والأدوات الحادة' },
       a: {
         en: 'Knives of any blade length, scissors with blades over 6 cm, razor blades not in a cartridge, tools over 20 cm, and anything designed to cause injury. These go in checked baggage or stay at home.',
-        ar: 'السكاكين بأي طول، والمقصات التي تتجاوز شفراتها ٦ سم، والشفرات غير المغلقة، والأدوات التي تتجاوز ٢٠ سم، وكل ما صُمم لإحداث إصابة. تُوضع في الأمتعة المسجلة أو تبقى في المنزل.',
+        ar: 'السكاكين بأي طول، والمقصات التي تتجاوز شفراتها 6 سم، والشفرات غير المغلقة، والأدوات التي تتجاوز 20 سم، وكل ما صُمم لإحداث إصابة. تُوضع في الأمتعة المسجلة أو تبقى في المنزل.',
       },
     },
     {
@@ -33,7 +33,7 @@ export default function Security() {
       q: { en: 'Powders and oversized liquids', ar: 'المساحيق والسوائل كبيرة الحجم' },
       a: {
         en: 'Powders over 350 ml may be screened separately or refused. Duty-free liquids bought after security are allowed if sealed in a tamper-evident bag with the receipt visible.',
-        ar: 'قد تُفتش المساحيق التي تتجاوز ٣٥٠ مل بشكل منفصل أو تُرفض. ويُسمح بسوائل التجارة الحرة المشتراة بعد الأمن إذا كانت مختومة في كيس واضح مع إظهار الفاتورة.',
+        ar: 'قد تُفتش المساحيق التي تتجاوز 350 مل بشكل منفصل أو تُرفض. ويُسمح بسوائل التجارة الحرة المشتراة بعد الأمن إذا كانت مختومة في كيس واضح مع إظهار الفاتورة.',
       },
     },
     {
@@ -47,17 +47,17 @@ export default function Security() {
       q: { en: 'Food and liquids in hand luggage', ar: 'الطعام والسوائل في الحقيبة اليدوية' },
       a: {
         en: 'Solid food is fine. Liquids, gels, pastes, creams, aerosols and jams count as liquids, including hummus, yoghurt and toothpaste, and must fit the 100 ml rule.',
-        ar: 'الطعام الصلب مسموح. أما السوائل والمواد الهلامية والمعاجين والكريمات والبخاخات والمربى فتُعد سوائل، بما فيها الحمص والزبادي ومعجون الأسنان، وتخضع لقاعدة ١٠٠ مل.',
+        ar: 'الطعام الصلب مسموح. أما السوائل والمواد الهلامية والمعاجين والكريمات والبخاخات والمربى فتُعد سوائل، بما فيها الحمص والزبادي ومعجون الأسنان، وتخضع لقاعدة 100 مل.',
       },
     },
   ];
 
   const allowances = [
-    { item: { en: 'Tobacco', ar: 'التبغ' }, value: { en: '200 cigarettes or 50 cigars', ar: '٢٠٠ سيجارة أو ٥٠ سيجارًا' } },
+    { item: { en: 'Tobacco', ar: 'التبغ' }, value: { en: '200 cigarettes or 50 cigars', ar: '200 سيجارة أو 50 سيجارًا' } },
     { item: { en: 'Alcohol', ar: 'الكحول' }, value: { en: '1 litre of spirits or 2 litres of wine', ar: 'لتر من المشروبات الروحية أو لتران من النبيذ' } },
-    { item: { en: 'Perfume', ar: 'العطور' }, value: { en: '60 ml', ar: '٦٠ مل' } },
-    { item: { en: 'Cash', ar: 'النقد' }, value: { en: 'Declare above $10,000 or equivalent', ar: 'يجب الإفصاح فوق ١٠٠٠٠ دولار أو ما يعادلها' } },
-    { item: { en: 'Goods', ar: 'السلع' }, value: { en: 'Up to $300 of personal goods', ar: 'حتى ٣٠٠ دولار من السلع الشخصية' } },
+    { item: { en: 'Perfume', ar: 'العطور' }, value: { en: '60 ml', ar: '60 مل' } },
+    { item: { en: 'Cash', ar: 'النقد' }, value: { en: 'Declare above $10,000 or equivalent', ar: 'يجب الإفصاح فوق 10000 دولار أو ما يعادلها' } },
+    { item: { en: 'Goods', ar: 'السلع' }, value: { en: 'Up to $300 of personal goods', ar: 'حتى 300 دولار من السلع الشخصية' } },
   ];
 
   return (
@@ -175,7 +175,7 @@ export default function Security() {
               <div className="badge badge-teal">100 ml</div>
               <p style={{ marginTop: 12 }}>
                 {isAr
-                  ? 'كل عبوة سائل يجب أن تكون ١٠٠ مل أو أقل، وكلها في كيس شفاف واحد بسعة لتر. الأكياس متوفرة مجانًا في الممرات.'
+                  ? 'كل عبوة سائل يجب أن تكون 100 مل أو أقل، وكلها في كيس شفاف واحد بسعة لتر. الأكياس متوفرة مجانًا في الممرات.'
                   : 'Every liquid container must be 100 ml or less, all in one clear one-litre bag. Bags are free at the lanes.'}
               </p>
             </div>
@@ -192,7 +192,7 @@ export default function Security() {
             <div className="panel-soft">
               <p className="small muted">
                 {isAr
-                  ? 'المسافرون العابرون يبقون في الجانب الآمن ولا يمرون بالجمارك. إذا كانت رحلتك التالية من صالة أخرى، استخدم القطار الآلي إلى الصالة ٤ أو القطار إلى الصالة ٣؛ لا تحتاج إلى الخروج والدخول من جديد.'
+                  ? 'المسافرون العابرون يبقون في الجانب الآمن ولا يمرون بالجمارك. إذا كانت رحلتك التالية من صالة أخرى، استخدم القطار الآلي إلى الصالة 4 أو القطار إلى الصالة 3؛ لا تحتاج إلى الخروج والدخول من جديد.'
                   : 'Connecting passengers stay airside and do not pass through customs. If your next flight leaves from another terminal, use the people mover to T4 or the rail link to T3; you do not need to exit and re-clear.'}
               </p>
               <Link to="/transport" className="link-arrow" style={{ marginTop: 14 }}>

@@ -5,11 +5,11 @@ import { useTheme } from '../theme.jsx';
 import { Icon } from './ui.jsx';
 
 const tickerItems = [
-  { en: 'Terminal 3 east concourse now open · gates C21–C26', ar: 'الممر الشرقي للصالة ٣ مفتوح الآن · البوابات C21–C26' },
+  { en: 'Terminal 3 east concourse now open · gates C21–C26', ar: 'الممر الشرقي للصالة 3 مفتوح الآن · البوابات C21–C26' },
   { en: 'Solar canopy live at car park P5', ar: 'المظلة الشمسية تعمل في الموقف P5' },
-  { en: 'AZURA Express every 10 minutes to Central Station', ar: 'أزورا إكسبريس كل ١٠ دقائق إلى المحطة المركزية' },
-  { en: 'Busiest security queues: 06:00–09:00 and 17:00–20:00', ar: 'أطول طوابير الأمن: ٠٦:٠٠–٠٩:٠٠ و١٧:٠٠–٢٠:٠٠' },
-  { en: 'Sensory room open in Terminal 2 beside gate B7', ar: 'الغرفة الحسية مفتوحة في الصالة ٢ بجوار البوابة B7' },
+  { en: 'AZURA Express every 10 minutes to Central Station', ar: 'أزورا إكسبريس كل 10 دقائق إلى المحطة المركزية' },
+  { en: 'Busiest security queues: 06:00–09:00 and 17:00–20:00', ar: 'أطول طوابير الأمن: 06:00–09:00 و17:00–20:00' },
+  { en: 'Sensory room open in Terminal 2 beside gate B7', ar: 'الغرفة الحسية مفتوحة في الصالة 2 بجوار البوابة B7' },
 ];
 
 function Ticker() {
