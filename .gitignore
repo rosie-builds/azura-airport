@@ -3,3 +3,4 @@ dist
 shots
 .vercel
 diag.mjs
+archeck.mjs
